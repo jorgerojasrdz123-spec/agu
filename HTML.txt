@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💧 Cuidado del Agua 🌍</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2907/2907206.png" type="image/png">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #e0f7fa, #b2dfdb);
+            color: #004d40;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #00796b, #004d40);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            background: linear-gradient(to right, #b2dfdb, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #004d40;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #009688;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 40px 25px;
+            max-width: 1000px;
+            margin: 40px auto;
+            background-color: #ffffffd9;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #00796b;
+            border-bottom: 3px solid #009688;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 25px;
+        }
+
+        .tips {
+            background-color: #b2dfdb;
+            padding: 20px;
+            border-left: 5px solid #00796b;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #004d40;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+
+        .team {
+            background-color: #00796b;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 0;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(30px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        section, header {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                border-bottom: 1px solid #00695c;
+                padding: 12px;
+            }
+
+            header h1 {
+                font-size: 2.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>💧 Cuidado del Agua 🌍</h1>
+        <p>El agua es la base de toda forma de vida en la Tierra. Aprender a usarla, protegerla y conservarla es una responsabilidad que nos pertenece a todos.</p>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Agua limpia y pura">
+    </header>
+
+    <nav>
+        <a href="#importancia">Importancia</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#problematicas">Problemáticas</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#consejos">Consejos</a>
+        <a href="#acciones">Acciones Escolares</a>
+    </nav>
+
+    <section id="importancia">
+        <h2>Importancia del Agua en la Vida</h2>
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=900" alt="Importancia del agua">
+        <p>
+            El agua cubre más del 70% de la superficie terrestre, pero solo un 2.5% es agua dulce, y de ese porcentaje, menos del 1% está disponible para el consumo humano.  
+            Es vital para la agricultura, la industria, la salud y el equilibrio del planeta. Sin ella, no existiría la vida tal como la conocemos.
+        </p>
+        <ul>
+            <li>Regula el clima global y permite el ciclo natural de la lluvia.</li>
+            <li>Transporta nutrientes y limpia los desechos de los organismos vivos.</li>
+            <li>Es fuente de energía hidroeléctrica y sustento económico en muchas regiones.</li>
+            <li>Es necesaria para la higiene, la salud y la alimentación humana.</li>
+        </ul>
+    </section>
+
+    <section id="beneficios">
+        <h2>Beneficios del Agua</h2>
+        <img src="https://images.unsplash.com/photo-1582719478147-0e0d2c6a9f3b?w=900" alt="Beneficios del agua">
+        <ul>
+            <li>Es el recurso natural más importante para la supervivencia.</li>
+            <li>Ayuda a regular la temperatura corporal y el metabolismo.</li>
+            <li>Permite el crecimiento de plantas, que generan oxígeno.</li>
+            <li>Favorece la biodiversidad en mares, ríos y lagos.</li>
+            <li>Es esencial para producir alimentos, ropa, energía y tecnología.</li>
+        </ul>
+    </section>
+
+    <section id="problematicas">
+        <h2>Principales Problemáticas del Agua</h2>
+        <img src="https://images.unsplash.com/photo-1592503250991-2d2e3b19b80f?w=900" alt="Contaminación del agua">
+        <p>
+            A pesar de su importancia, el agua dulce enfrenta graves amenazas.  
+            Según la ONU, más de 2 mil millones de personas viven sin acceso a agua potable segura.
+        </p>
+        <ul>
+            <li>Contaminación por basura, petróleo, plásticos y fertilizantes.</li>
+            <li>Escasez en regiones áridas debido al cambio climático.</li>
+            <li>Desperdicio excesivo en hogares e industrias.</li>
+            <li>Desforestación que afecta el ciclo del agua.</li>
+            <li>Falta de conciencia y educación ambiental.</li>
+        </ul>
+    </section>
+
+    <section id="soluciones">
+        <h2>Soluciones y Medidas de Protección</h2>
+        <img src="https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?w=900" alt="Soluciones para cuidar el agua">
+        <p>Existen múltiples formas de cuidar y reutilizar el agua tanto a nivel individual como global:</p>
+        <ul>
+            <li>Plantas de tratamiento para purificar aguas residuales.</li>
+            <li>Captación de agua de lluvia en zonas rurales.</li>
+            <li>Educación ambiental y programas escolares.</li>
+            <li>Reducción del uso de plásticos y productos contaminantes.</li>
+            <li>Implementación de políticas de protección de cuerpos de agua.</li>
+        </ul>
+    </section>
+
+    <section id="consejos">
+        <h2>Consejos para Cuidar el Agua en Casa</h2>
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=900" alt="Cuidado del agua">
+        <div class="tips">
+            <ul>
+                <li>Usa una cubeta en lugar de manguera para lavar el auto.</li>
+                <li>Repara cualquier fuga, incluso la más pequeña.</li>
+                <li>No tires basura ni aceites en el drenaje.</li>
+                <li>Utiliza regaderas ahorradoras y recolectores de agua de lluvia.</li>
+                <li>Descongela los alimentos en el refrigerador, no bajo el chorro de agua.</li>
+            </ul>
+        </div>
+        <p>
+            Cuidar el agua no requiere grandes esfuerzos, solo pequeños cambios en la rutina diaria.  
+            Cada gota que ahorres contribuye a un planeta más limpio y sustentable.
+        </p>
+    </section>
+
+    <section id="acciones">
+        <h2>Acciones Escolares y Comunitarias</h2>
+        <img src="https://images.unsplash.com/photo-1532619675605-7434724b46e0?w=900" alt="Acciones comunitarias">
+        <p>
+            Las escuelas y comunidades juegan un papel clave en la conservación del agua. Algunas acciones que pueden realizarse son:
+        </p>
+        <ul>
+            <li>Campañas de reforestación y limpieza de ríos.</li>
+            <li>Charlas educativas sobre el ciclo del agua y su uso racional.</li>
+            <li>Instalación de sistemas de captación de lluvia en planteles.</li>
+            <li>Concursos y ferias escolares de ciencia ambiental.</li>
+            <li>Proyectos colaborativos entre estudiantes y vecinos para reducir el consumo.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Educación Ambiental | Unidos por un futuro con agua para todos 💧</p>
+    </footer>
+
+    <div class="team">
+        5AM Programación | Acuña Landaverde Ruby Alejandra - Rojas Rodríguez Jorge Manuel
+    </div>
+
+</body>
+</html>
